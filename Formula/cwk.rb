@@ -5,11 +5,11 @@ class Cwk < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tasuku43/cwk/releases/download/v0.4.0/cwk_v0.4.0_darwin_arm64.tar.gz"
-      sha256 "adfcbe4290279be15f85d9b99e26b28af94052de5f4d353792029082c0cde376"
+      url "https://github.com/tasuku43/cwk/releases/download/v0.5.0/cwk_v0.5.0_darwin_arm64.tar.gz"
+      sha256 "2eb8ff703981b2c8c7268bdc31477dd552eb61055e2ed559e7968726f354653a"
     else
-      url "https://github.com/tasuku43/cwk/releases/download/v0.4.0/cwk_v0.4.0_darwin_amd64.tar.gz"
-      sha256 "d7fb380cb1ac511712a9444332f41ab387d7fb63e95da41d76964abfe155b11f"
+      url "https://github.com/tasuku43/cwk/releases/download/v0.5.0/cwk_v0.5.0_darwin_amd64.tar.gz"
+      sha256 "5d5db18702194c6142a25a5ddbeb3631f8165c7b5556f816b9db11b18a5d5047"
     end
   end
 
